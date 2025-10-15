@@ -31,4 +31,4 @@ It provides RESTful APIs to perform all basic **CRUD (Create, Read, Update, Dele
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/jpiyush15/BookApplication.git
+   git clone https://github.com/jpiyush15/Book-Management-Application.git
